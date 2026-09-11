@@ -3919,7 +3919,7 @@ function renderMgmtEditor() {
   var roleOptions = section === 'core'
     ? [
         'Owner','Co-Owner','Asisten Owner',
-        'General Manager','Manager Tim Kompetitif',
+        'General Manager','Manager Tim Kompetitif','Asisten Manager',
         'Head Coach','Coach','Assistant Coach',
         'Analyst','Data Analyst','Performance Analyst',
         'Kapten Tim Kompetitif',
@@ -3994,7 +3994,7 @@ function saveMgmtRow(idx, section) {
   if(section === 'core') {
     var badgeMap = {
       'Owner':'👑 Owner','Co-Owner':'👑 Co-Owner','Asisten Owner':'🛡️ Asisten Owner',
-      'General Manager':'💼 GM','Manager Tim Kompetitif':'🏆 Manager',
+      'General Manager':'💼 GM','Manager Tim Kompetitif':'🏆 Manager','Asisten Manager':'🏆 Asisten Manager',
       'Head Coach':'🎓 Head Coach','Coach':'🎓 Coach','Assistant Coach':'🎓 Asst. Coach',
       'Analyst':'📊 Analyst','Data Analyst':'📊 Data Analyst','Performance Analyst':'📊 Perf. Analyst',
       'Kapten Tim Kompetitif':'🎯 Kapten',
@@ -4046,7 +4046,7 @@ function addMgmtMember() {
 // ===================== AUTO-SORT BY POSITION =====================
 var CORE_POSITION_ORDER = [
   'Owner','Co-Owner','Asisten Owner',
-  'General Manager','Manager Tim Kompetitif',
+  'General Manager','Manager Tim Kompetitif','Asisten Manager',
   'Head Coach','Coach','Assistant Coach',
   'Analyst','Data Analyst','Performance Analyst',
   'Kapten Tim Kompetitif',
